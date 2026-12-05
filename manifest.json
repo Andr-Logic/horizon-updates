@@ -1,7 +1,9 @@
 {
   "versions": {
     "26.3": {
-      "url": "https://github.com/Andr-Logic/horizon-updates/releases/download/v26.3/horizon-26.3.zip"
+      "url": "https://github.com/Andr-Logic/horizon-updates/releases/download/v26.3/horizon-26.3.zip",
+      "size": 493800748,
+      "sha256": "5b597962202476cab9c811f7d079e2e57310ebd5ef0bc3c18dbfd7871ceb56c0"
     }
   }
 }
